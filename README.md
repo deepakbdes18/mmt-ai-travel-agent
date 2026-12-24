@@ -2,6 +2,8 @@
 
 A working prototype that plans and books a family trip through conversation, inside MakeMyTrip's own booking card. Made for the Razorpay Design, Design Builder Intern exercise at IIT Roorkee.
 
+**[Open the prototype](https://deepakbdes18.github.io/mmt-ai-travel-agent/)**
+
 This is a redesign concept, not the live MakeMyTrip site. Flights, hotels, prices, ratings and supplier replies are samples, and no real payment is taken.
 
 ![Home page with the booking card and the Myra switch](docs/home.jpg)
@@ -18,7 +20,7 @@ Myra stops being a separate chat button. A switch on the booking card turns the 
 
 ![Myra showing stays with photos, ratings and prices beside the trip so far](docs/myra-stays.jpg)
 
-## Run it
+## Run it on your computer
 
 The page loads its photo search files over HTTP, so use a small local server instead of opening the file directly.
 
