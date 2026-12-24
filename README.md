@@ -6,6 +6,12 @@ A working prototype that plans and books a family trip through conversation, ins
 
 This is a redesign concept, not the live MakeMyTrip site. Flights, hotels, prices, ratings and supplier replies are samples, and no real payment is taken.
 
+## Watch the walkthrough
+
+[![Watch the walkthrough video, 54 seconds](docs/walkthrough-cover.jpg)](https://deepakbdes18.github.io/mmt-ai-travel-agent/docs/walkthrough.mp4)
+
+Click the picture to play the video (54 seconds, with sound), or [open the file in this repo](docs/walkthrough.mp4).
+
 ![Home page with the booking card and the Myra switch](docs/home.jpg)
 
 ## Who it is for
@@ -75,6 +81,7 @@ src/app.js           trip logic, Myra's replies and every screen state
 src/runtime.js       small template layer on top of React
 src/styles.css       styles and motion
 assets/              photos, icons and fonts
+docs/                walkthrough video and README pictures
 assets/photo-search/ vision model and place list
 vendor/              React
 ```
